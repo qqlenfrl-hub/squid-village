@@ -1703,14 +1703,14 @@ $('#mediaOut').setAttribute('aria-pressed',String(activeMedia))
 $('#muteAll').textContent=mute?'소리 켜기':'전체 음소거'
 $('#routeInfo').textContent=mute?'음소거 중':audio?.state!=='running'?'발소리 테스트를 눌러 주세요':activeMedia?'미디어 출력 중':wantMedia?'기본 출력 중 · 미디어 연결 대기':'기본 출력 중'
 }
-function route(on){
+function setAudioRoute(on){
 activeMedia=on
 if(direct)direct.gain.value=on?0:1
 statusAudio()
 }
 function output(media){
 const token=++serial
-if(!media){player?.pause();route(false);return}
+if(!media){player?.pause();setAudioRoute(false);return}
 try{
 if(!streamOut){
 streamOut=audio.createMediaStreamDestination()
@@ -1721,10 +1721,10 @@ player.setAttribute('playsinline','')
 player.setAttribute('webkit-playsinline','')
 player.srcObject=streamOut.stream
 document.body.append(player)
-player.onpause=player.onerror=()=>{if(player.paused||player.error)route(false)}
+player.onpause=player.onerror=()=>{if(player.paused||player.error)setAudioRoute(false)}
 }
-Promise.resolve(player.play()).then(()=>{if(token===serial)route(!player.paused&&streamOut.stream.active)}).catch(()=>{if(token===serial)route(false)})
-}catch{route(false)}
+Promise.resolve(player.play()).then(()=>{if(token===serial)setAudioRoute(!player.paused&&streamOut.stream.active)}).catch(()=>{if(token===serial)setAudioRoute(false)})
+}catch{setAudioRoute(false)}
 }
 function preview(){
 mute=false;unlock();syncMute();statusAudio()
