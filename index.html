@@ -11,15 +11,82 @@ b,#toast{color:#ffbf57}b{font-size:19px}footer{bottom:0;width:100%;text-align:ce
 #event20 #keys20 button[data-act=special]{color:#ffdb83;border:1px solid #d48637}
 #event20 #keys20 button.ready41{background:#ffe375;color:#661f08;box-shadow:0 0 18px #ffa12a}
 #event20:has([data-act=special]) #pause20{left:50%;top:3px;font-size:11px;padding:4px 11px}
-</style><body class=start40><style>#rushBtn24,#shortRun,body.start40 main> :not(footer),body.start40 footer>:not(#title):not(button:first-of-type),body.start40 #pad{display:none!important}
-body.start40 footer{position:absolute;inset:0;width:100%;height:100%;box-sizing:border-box;transform:none;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:clamp(14px,4vh,38px);padding:0 0 max(10vh,env(safe-area-inset-bottom));background:linear-gradient(transparent 15%,#050d1b40 43%,#070e1df0 100%)}
-body.start40 #title{font:1000 clamp(45px,min(15vw,17vh),144px)/1.17 "Malgun Gothic",system-ui;letter-spacing:-.07em;color:#fff4d7;text-shadow:0 .055em 0 #b63920,0 .09em 0 #671f17,0 .115em .19em #110502;margin:0;padding-right:.07em;white-space:nowrap;-webkit-text-stroke:.013em #fff4d7}
-body.start40 footer button:first-of-type{font:900 clamp(18px,3.6vh,29px)/1.2 system-ui;letter-spacing:.04em;color:#321507;background:linear-gradient(#ffda78,#ffa631);padding:.74em 2.45em;border-radius:2em;box-shadow:inset 0 2px #fff2bf,0 5px #ab4018,0 12px 25px #080912ab;border:0;margin:0;pointer-events:auto}
-body.start40 footer button:first-of-type:active{translate:0 4px}
-body.start40 footer button:disabled{opacity:.68}
+</style><body class=start40><style>#rushBtn24,#shortRun,.garland43,.glint43,#credit43,.logo43,body.start40 main>:not(footer),body.start40 footer>:not(#title):not(button:first-of-type):not(.garland43):not(.glint43):not(#credit43),body.start40 #pad{display:none!important}
+body.start40>canvas{filter:blur(2.6px) saturate(1.24) brightness(.89);transform:scale(1.02)}
+body.start40 footer{position:absolute;inset:0;width:100%;height:100%;transform:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(12px,4vh,38px);padding:0;isolation:isolate;background:radial-gradient(ellipse at 42% 41%,#fe95522b,transparent 52%),radial-gradient(ellipse at 75% 86%,#e946502e,transparent 44%),linear-gradient(#24152b73,#340e253d 52%,#201026bf)}
+body.start40 #title{margin:0;width:min(93vw,112vh,820px);filter:drop-shadow(0 8px 12px #260e1d70)}
+body.start40 .logo43,body.start40 .garland43,body.start40 .glint43,body.start40 #credit43{display:block!important}
+.logo43{width:100%;height:auto;overflow:visible}
+.garland43{position:absolute;left:-1%;top:-1.5vh;width:102%;height:min(15vh,13vw);z-index:-1}
+.wire43{width:100%;height:100%;display:block}
+.bulb43,.glint43{position:absolute;display:block;border-radius:100%;background:currentColor;box-shadow:0 0 6px currentColor,0 0 22px 4px currentColor;animation:light43 3s ease-in-out infinite alternate}
+.bulb43{width:clamp(8px,1.35vw,22px);aspect-ratio:.83;transform:translateX(-50%);margin-top:6px}
+.bulb43:before{content:"";position:absolute;bottom:91%;left:19%;width:62%;height:8px;background:#422333;border-radius:3px 3px 0 0}
+.glint43{aspect-ratio:1;color:#ffd68a;z-index:-1;animation:float43 5s ease-in-out infinite alternate}
+body.start40 footer button:first-of-type{display:flex;align-items:center;justify-content:center;gap:.6em;font:900 clamp(18px,min(5.3vw,4.2vh),30px)/1.15 "Malgun Gothic",system-ui;color:#612538;background:linear-gradient(#fff195,#ffbb50);padding:.69em 2.12em;border-radius:3em;border:.13em solid #fff5cb;box-shadow:0 .2em #e66b39,0 .27em 0 .12em #58213a,0 .58em .8em #31163288,inset 0 .12em #fff8c6;margin:0;pointer-events:auto;transition:transform .16s}
+body.start40 footer button:first-of-type:before{content:"";width:.68em;height:.82em;background:#a73c37;clip-path:polygon(0 0,100% 50%,0 100%)}
+body.start40 footer button:first-of-type:hover{transform:translateY(-3px) scale(1.04)}
+body.start40 footer button:first-of-type:active{transform:translateY(4px)}
+body.start40 #credit43{position:absolute;bottom:max(4vh,env(safe-area-inset-bottom));font:600 clamp(12px,1.72vh,16px)/1.3 system-ui;color:#fff2dd;letter-spacing:.05em;text-shadow:0 1px 4px #1a0816}
+.squid43{animation:squid43 2.8s ease-in-out infinite alternate;transform-origin:330px 151px}
+.stars43{animation:light43 1.4s infinite alternate}
+@keyframes squid43{from{transform:rotate(-3deg) translateY(3px)}to{transform:rotate(3deg) translateY(-6px)}}
+@keyframes light43{0%{opacity:.63}100%{opacity:1}}
+@keyframes float43{from{transform:translateY(9px);opacity:.17}to{transform:translate(7px,-15px);opacity:.9}}
+@media(orientation:portrait){.garland43{height:17vh;top:0}.bulb43{width:2.2vw}body.start40 footer{gap:6vh;padding:0 0 3vh}}
+@media(prefers-reduced-motion:reduce){.squid43,.stars43,.bulb43,.glint43{animation:none}}
+
+</style><style>body.start40 footer{padding-bottom:5vh;background:radial-gradient(ellipse at 42% 41%,#fe95522b,transparent 52%),radial-gradient(ellipse at 75% 76%,#e946502e,transparent 44%),linear-gradient(#24152b73,#340e253d 49%,#201026af 78%,#160f24f5)}
+body.start40 #credit43{position:absolute;bottom:max(3.6vh,calc(env(safe-area-inset-bottom) + 6px));left:0;width:100%;color:#fff0d8;text-align:center;font:600 clamp(12px,1.75vh,17px)/1.4 system-ui,sans-serif;letter-spacing:.055em;text-shadow:0 1px 5px #140719}
+#credit43 .dev44{display:flex;align-items:center;justify-content:center;gap:10px}
+.dev44 svg{width:clamp(42px,6.5vw,88px);height:10px;color:#ffcb84}
+.dev44 svg:last-child{transform:scaleX(-1)}
+#credit43 .rights44{display:block;margin-top:clamp(3px,.66vh,9px);font:500 clamp(10px,1.42vh,14px)/1.35 system-ui,sans-serif;color:#e1ced1;letter-spacing:.033em}
+#credit43 .build44{position:absolute;right:max(3.3vw,env(safe-area-inset-right));bottom:0;font:600 clamp(10px,1.4vh,14px)/1.35 system-ui,sans-serif;letter-spacing:.095em;font-variant-numeric:tabular-nums;color:#efdbcb}
+.build44 span{color:#ffca84;margin:0 .6em}
+body.start40 footer button:first-of-type:focus-visible{outline:3px solid #fff7c9;outline-offset:9px}
+@media(max-height:500px){body.start40 #title{width:min(93vw,103vh)}body.start40 footer{gap:3.3vh;padding-bottom:6vh}body.start40 #credit43{bottom:max(2.8vh,env(safe-area-inset-bottom))}}
+@media(max-height:350px){body.start40 #title{width:min(93vw,90vh)}body.start40 footer button:first-of-type{padding:.52em 1.9em;font-size:16px}}
+@media(max-width:600px) and (min-height:501px){#credit43 .build44{position:static;display:block;margin-top:7px;color:#eac7aa}body.start40 #credit43{bottom:max(5vh,calc(env(safe-area-inset-bottom) + 10px))}}
+@media(max-width:600px) and (max-height:500px){#credit43 .build44{right:2vw;bottom:17px;font-size:9px;letter-spacing:0}}
+@media(max-height:440px) and (min-width:600px){body.start40 footer{padding-bottom:calc(6vh + env(safe-area-inset-bottom))}}
 </style><main><header><div class=panel><div id=brand>오징어마을</div><small id=loc>영등포  •  야간 영업</small></div><div class=panel id=stats>오늘의 목표　<b>11접시</b></div></header>
 <div id=tag></div><div id=toast></div><div id=dot hidden></div><div id=ask hidden></div>
-<footer><div id=title>오징어마을</div><div id=desc>소스와 특별 주문을 맞춰 보세요! 도장 3개마다 20초 가속!</div><button disabled>가게 준비 중…</button><div id=help>WASD 이동　 ·　 마우스 드래그 / 방향키 시점　 ·　 V 손님 보기　 ·　 F 목표　 ·　 Q 뒤돌기　 ·　 Shift 달리기　 ·　 E 행동　 ·　 P 일시정지　 ·　 B 음악　 ·　 M 전체 소리</div><div id="phonehelp">왼쪽 스틱으로 이동 · 끝까지 밀면 달리기<br>　화면 드래그로 시점 조절 · 오른쪽 버튼으로 행동</div></footer></main>
+<footer><div id=title><svg class="logo43" viewBox="0 0 660 315" role="img" aria-label="오징어마을" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="skin43" x2="0" y2="1"><stop stop-color="#ffba74"/><stop offset="1" stop-color="#ff695b"/></linearGradient>
+<path id="star43" d="M0 -16 Q3 -3 13 0 Q3 3 0 16 Q-3 3 -13 0 Q-3 -3 0 -16" fill="#fff6b6"/>
+<g id="words43" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(55 187) rotate(-8 49 48)"><ellipse cx="48" cy="28" rx="32" ry="24"/><path d="M48 58V85M3 87H94"/></g>
+<g transform="translate(171 168) rotate(-4 47 50)"><path d="M4 8H53M30 10Q29 31 3 46M29 25L53 44M83 4V48"/><ellipse cx="49" cy="82" rx="32" ry="19"/></g>
+<g transform="translate(281 158) rotate(2 46 50)"><ellipse cx="29" cy="51" rx="26" ry="37"/><path d="M61 50H86M91 5V99"/></g>
+<g transform="translate(403 165) rotate(4 50 48)"><path d="M4 16H51V85H4ZM82 6V98M83 49H102"/></g>
+<g transform="translate(529 179) rotate(9 46 50)"><ellipse cx="46" cy="11" rx="30" ry="14"/><path d="M2 39H90M12 62H80V85H12V108H84"/></g>
+</g></defs>
+<g class="squid43" stroke="#512239" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M279 99Q239 111 242 75Q242 50 224 59Q207 71 231 106Q245 127 285 124" fill="#ff8b67"/>
+<path d="M373 96Q414 111 427 68Q435 52 446 62Q456 74 428 101Q402 127 377 122" fill="#ff9670"/>
+<path d="M280 91 Q251 95 260 73 Q275 39 316 13 Q330 4 344 15 Q391 47 398 73Q405 93 380 91 C396 145 360 158 328 154 C284 154 261 135 280 91Z" fill="url(#skin43)"/>
+<path d="M281 61Q298 37 318 29" stroke="#ffdfaa" stroke-width="8" fill="none"/>
+<path d="M280 72Q331 61 379 72L384 87Q330 78 274 88Z" fill="#fffcde" stroke-width="4"/>
+<circle cx="330" cy="74" r="10" stroke="none" fill="#ff674d"/>
+<g stroke="none" fill="#502037"><ellipse cx="302" cy="104" rx="7" ry="10"/><ellipse cx="356" cy="104" rx="7" ry="10"/><g fill="#fff"><circle cx="304" cy="100" r="2.6"/><circle cx="358" cy="100" r="2.6"/></g>
+<ellipse cx="289" cy="118" rx="10" ry="5" fill="#ff5359"/><ellipse cx="367" cy="118" rx="10" ry="5" fill="#ff5359"/></g>
+<path d="M315 115Q329 122 343 115Q329 145 315 115Z" fill="#9c3144" stroke-width="4"/>
+<path d="M287 134 Q247 125 248 153 Q251 167 265 158 Q265 144 284 151M370 135 Q412 125 411 153 Q408 167 395 158 Q394 144 376 151" fill="#ff8766"/>
+</g>
+<g fill="none">
+<use href="#words43" stroke="#401933" stroke-width="36" y="10"/>
+<use href="#words43" stroke="#5e2536" stroke-width="35"/>
+<use href="#words43" stroke="#ef6949" stroke-width="25" y="5"/>
+<use href="#words43" stroke="#fff3cc" stroke-width="21"/>
+<use href="#words43" stroke="#ffcb72" stroke-width="19" clip-path="url(#last43)"/><g transform="translate(529 179) rotate(9 46 50)"><ellipse cx="46" cy="11" rx="30" ry="14" stroke="#662637" stroke-width="23"/><path d="M2 39H90M12 62H80V85H12V108H84" stroke="#662637" stroke-width="23" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="46" cy="11" rx="30" ry="14" stroke="#ffce73" stroke-width="14"/><path d="M2 39H90M12 62H80V85H12V108H84" stroke="#ffce73" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/></g>
+<clipPath id="last43"><rect x="389" y="124" width="262" height="190"/></clipPath>
+</g>
+<g class="stars43"><use href="#star43" x="178" y="114"/><use href="#star43" x="481" y="70"/><use href="#star43" x="628" y="162"/><use href="#star43" x="27" y="218"/></g>
+<path d="M455 136C420 109 452 99 459 114C474 97 490 123 455 136" fill="#ff8c81"/>
+<path d="M112 152l-16 -18m36 10 -5 -22m413 16 8 -22m12 31 19 -16" stroke="#ffcd67" stroke-width="9" stroke-linecap="round"/>
+</svg></div><div class="garland43"><svg aria-hidden="true" class="wire43" preserveAspectRatio="none" viewBox="0 0 1000 120"><path d="M-10 19 Q500 134 1010 19" fill="none" stroke="#301d31" stroke-width="4"/></svg><span class="bulb43" style="left:3.125%;top:23.27%;color:#ffb089;animation-delay:-0.0s"></span><span class="bulb43" style="left:9.375%;top:33.35%;color:#ffe9a4;animation-delay:-0.74s"></span><span class="bulb43" style="left:15.625%;top:41.98%;color:#a7f5de;animation-delay:-1.48s"></span><span class="bulb43" style="left:21.875%;top:49.18%;color:#ffdc91;animation-delay:-2.2199999999999998s"></span><span class="bulb43" style="left:28.125%;top:54.93%;color:#ffb089;animation-delay:-2.96s"></span><span class="bulb43" style="left:34.375%;top:59.25%;color:#ffe9a4;animation-delay:-3.7s"></span><span class="bulb43" style="left:40.625%;top:62.13%;color:#a7f5de;animation-delay:-4.4399999999999995s"></span><span class="bulb43" style="left:46.875%;top:63.57%;color:#ffdc91;animation-delay:-5.18s"></span><span class="bulb43" style="left:53.125%;top:63.57%;color:#ffb089;animation-delay:-5.92s"></span><span class="bulb43" style="left:59.375%;top:62.13%;color:#ffe9a4;animation-delay:-6.66s"></span><span class="bulb43" style="left:65.625%;top:59.25%;color:#a7f5de;animation-delay:-7.4s"></span><span class="bulb43" style="left:71.875%;top:54.93%;color:#ffdc91;animation-delay:-8.14s"></span><span class="bulb43" style="left:78.125%;top:49.18%;color:#ffb089;animation-delay:-8.879999999999999s"></span><span class="bulb43" style="left:84.375%;top:41.98%;color:#ffe9a4;animation-delay:-9.62s"></span><span class="bulb43" style="left:90.625%;top:33.35%;color:#a7f5de;animation-delay:-10.36s"></span><span class="bulb43" style="left:96.875%;top:23.27%;color:#ffdc91;animation-delay:-11.1s"></span></div><span class="glint43" style="left:6%;top:48%;width:8px;animation-delay:-0.0s"></span><span class="glint43" style="left:20%;top:71%;width:5px;animation-delay:-0.59s"></span><span class="glint43" style="left:87%;top:24%;width:6px;animation-delay:-1.18s"></span><span class="glint43" style="left:79%;top:14%;width:7px;animation-delay:-2.36s"></span><span class="glint43" style="left:57%;top:85%;width:5px;animation-delay:-2.9499999999999997s"></span><span class="glint43" style="left:81%;top:82%;width:6px;animation-delay:-3.54s"></span><span class="glint43" style="left:9%;top:25%;width:3px;animation-delay:-4.72s"></span><span class="glint43" style="left:14%;top:32%;width:7px;animation-delay:-5.8999999999999995s"></span><span class="glint43" style="left:51%;top:88%;width:7px;animation-delay:-7.08s"></span><span class="glint43" style="left:36%;top:85%;width:4px;animation-delay:-7.67s"></span><span class="glint43" style="left:50%;top:20%;width:3px;animation-delay:-8.26s"></span><span class="glint43" style="left:76%;top:19%;width:4px;animation-delay:-8.85s"></span><span class="glint43" style="left:9%;top:33%;width:5px;animation-delay:-9.44s"></span><span class="glint43" style="left:37%;top:21%;width:7px;animation-delay:-10.03s"></span><span class="glint43" style="left:81%;top:25%;width:7px;animation-delay:-10.62s"></span><span class="glint43" style="left:85%;top:95%;width:8px;animation-delay:-11.209999999999999s"></span><span class="glint43" style="left:9%;top:24%;width:7px;animation-delay:-11.799999999999999s"></span><span class="glint43" style="left:60%;top:94%;width:8px;animation-delay:-12.389999999999999s"></span><span class="glint43" style="left:69%;top:97%;width:8px;animation-delay:-13.569999999999999s"></span><span class="glint43" style="left:18%;top:22%;width:5px;animation-delay:-14.75s"></span><small id="credit43"><span class="dev44"><svg aria-hidden="true" viewBox="0 0 80 10"><path d="M0 5L62 4.3V5.7ZM64 5Q70 4 71 0Q72 4 78 5Q72 6 71 10Q70 6 64 5" fill="currentColor"/></svg>개발자. 다정한프랜<svg aria-hidden="true" viewBox="0 0 80 10"><path d="M0 5L62 4.3V5.7ZM64 5Q70 4 71 0Q72 4 78 5Q72 6 71 10Q70 6 64 5" fill="currentColor"/></svg></span><span class="rights44">© 2026 다정한프랜. All rights reserved.</span><span class="build44">2026.12<span>✦</span>Ver. 44</span></small><div id=desc>소스와 특별 주문을 맞춰 보세요! 도장 3개마다 20초 가속!</div><button disabled>가게 준비 중…</button><div id=help>WASD 이동　 ·　 마우스 드래그 / 방향키 시점　 ·　 V 손님 보기　 ·　 F 목표　 ·　 Q 뒤돌기　 ·　 Shift 달리기　 ·　 E 행동　 ·　 P 일시정지　 ·　 B 음악　 ·　 M 전체 소리</div><div id="phonehelp">왼쪽 스틱으로 이동 · 끝까지 밀면 달리기<br>　화면 드래그로 시점 조절 · 오른쪽 버튼으로 행동</div></footer></main>
 <style>
 html,body{width:100%;height:100%;overflow:hidden}canvas{position:fixed;inset:0;z-index:0}main,#pad,#warning{z-index:1}body{background:transparent}html{background:#101520}#pad,#phonehelp{display:none}
 .touch,.touch *{touch-action:none;-webkit-touch-callout:none;-webkit-user-select:none}
@@ -4037,7 +4104,7 @@ function lobby24(){
  stats.classList.add('cash24')
  stats.innerHTML='<button id="gear24">장비 상점　<span>'+wallet24.toLocaleString()+'원</span> ›</button>'
  $('#gear24').onclick=()=>{drawShop24();store24.showModal()}
- if(mode==='intro')$('#title').textContent='오징어마을';$('#desc').innerHTML='<span>심야 영업</span>　오징어를 뺏고 한 번 더 누르면 입구로 질주! 황금 오징어는 5초 안에 주문판 열기'
+ $('#desc').innerHTML='<span>심야 영업</span>　오징어를 뺏고 한 번 더 누르면 입구로 질주! 황금 오징어는 5초 안에 주문판 열기'
 }
 function drawShop24(){
  store24.innerHTML='<div class="head24"><strong>장비 상점</strong><button id="leave24">닫기 ×</button></div><div class="money24">사용 가능　<b>'+wallet24.toLocaleString()+'원</b></div>'+
